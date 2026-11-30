@@ -1,6 +1,8 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "font"
+    ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -18,18 +20,17 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "font"
+    ],
     "south_asia": [
       "https",
       "google",
       "articles",
       "news",
       "href",
-      "opinion",
-      "china",
       "xinhua",
-      "english",
-      "nbsp"
+      "english"
     ],
     "middle_east": [],
     "east_asia": [],
