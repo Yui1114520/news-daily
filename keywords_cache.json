@@ -23,14 +23,16 @@
       "https",
       "google",
       "articles",
-      "news"
+      "news",
+      "href",
+      "opinion",
+      "china",
+      "xinhua",
+      "english",
+      "nbsp"
     ],
-    "middle_east": [
-      "spacex"
-    ],
-    "east_asia": [
-      "href"
-    ],
+    "middle_east": [],
+    "east_asia": [],
     "sub_sahara": [],
     "east_europe": [],
     "latin_america": [],
@@ -38,5 +40,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
