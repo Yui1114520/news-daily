@@ -1,8 +1,6 @@
 {
   "domains": {
-    "diplomacy": [
-      "font"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -20,17 +18,13 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "font"
-    ],
+    "north_america": [],
     "south_asia": [
       "https",
       "google",
       "articles",
       "news",
-      "href",
-      "xinhua",
-      "english"
+      "href"
     ],
     "middle_east": [],
     "east_asia": [],
@@ -41,5 +35,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
