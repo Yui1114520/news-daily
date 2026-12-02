@@ -18,10 +18,7 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "deepseek",
-      "nvidia"
-    ],
+    "north_america": [],
     "south_asia": [
       "https",
       "google",
