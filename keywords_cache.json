@@ -18,17 +18,13 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "luigi"
-    ],
+    "north_america": [],
     "south_asia": [
       "https",
       "google",
       "articles",
       "news",
-      "href",
-      "xinhua",
-      "english"
+      "href"
     ],
     "middle_east": [],
     "east_asia": [],
