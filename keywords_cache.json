@@ -18,7 +18,9 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "luigi"
+    ],
     "south_asia": [
       "https",
       "google",
@@ -37,5 +39,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
