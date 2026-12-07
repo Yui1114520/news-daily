@@ -18,14 +18,15 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "openai"
+    ],
     "south_asia": [
       "https",
       "google",
       "articles",
       "news",
       "href",
-      "china",
       "xinhua",
       "english"
     ],
