@@ -24,7 +24,10 @@
       "google",
       "articles",
       "news",
-      "href"
+      "href",
+      "china",
+      "xinhua",
+      "english"
     ],
     "middle_east": [],
     "east_asia": [],
@@ -35,5 +38,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
