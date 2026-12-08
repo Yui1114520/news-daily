@@ -19,25 +19,26 @@
   },
   "regions": {
     "north_america": [
-      "openai"
+      "politico"
     ],
     "south_asia": [
       "https",
       "google",
       "articles",
       "news",
-      "href",
-      "xinhua",
-      "english"
+      "href"
     ],
     "middle_east": [],
     "east_asia": [],
-    "sub_sahara": [],
+    "sub_sahara": [
+      "xinhua",
+      "english"
+    ],
     "east_europe": [],
     "latin_america": [],
     "west_europe": [],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
