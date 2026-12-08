@@ -15,13 +15,15 @@
       "articles",
       "href",
       "xinhua",
-      "china",
       "english"
     ],
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "megaspeed",
+      "nvidia"
+    ],
     "south_asia": [
       "https",
       "google",
