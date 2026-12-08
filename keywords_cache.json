@@ -13,14 +13,20 @@
       "https",
       "google",
       "articles",
-      "href"
+      "href",
+      "xinhua",
+      "china",
+      "world",
+      "business",
+      "photos",
+      "video",
+      "english",
+      "nbsp"
     ],
     "military": []
   },
   "regions": {
-    "north_america": [
-      "politico"
-    ],
+    "north_america": [],
     "south_asia": [
       "https",
       "google",
