@@ -15,14 +15,19 @@
       "articles",
       "href",
       "xinhua",
-      "english"
+      "english",
+      "china",
+      "world",
+      "business",
+      "photos",
+      "video",
+      "nbsp"
     ],
     "military": []
   },
   "regions": {
     "north_america": [
-      "megaspeed",
-      "nvidia"
+      "vaez"
     ],
     "south_asia": [
       "https",
