@@ -16,19 +16,12 @@
       "href",
       "xinhua",
       "english",
-      "china",
-      "world",
-      "business",
-      "photos",
-      "video",
-      "nbsp"
+      "china"
     ],
     "military": []
   },
   "regions": {
-    "north_america": [
-      "vaez"
-    ],
+    "north_america": [],
     "south_asia": [
       "https",
       "google",
@@ -48,5 +41,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
