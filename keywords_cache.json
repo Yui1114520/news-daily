@@ -8,32 +8,15 @@
     "social_movement": [],
     "security": [],
     "economy": [],
-    "culture": [
-      "news",
-      "https",
-      "google",
-      "articles",
-      "href",
-      "xinhua",
-      "english"
-    ],
+    "culture": [],
     "military": []
   },
   "regions": {
     "north_america": [],
-    "south_asia": [
-      "https",
-      "google",
-      "articles",
-      "news",
-      "href"
-    ],
+    "south_asia": [],
     "middle_east": [],
     "east_asia": [],
-    "sub_sahara": [
-      "xinhua",
-      "english"
-    ],
+    "sub_sahara": [],
     "east_europe": [],
     "latin_america": [],
     "west_europe": [],
