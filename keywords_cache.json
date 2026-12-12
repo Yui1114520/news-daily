@@ -14,14 +14,7 @@
   "regions": {
     "north_america": [
       "xinhua",
-      "english",
-      "china",
-      "world",
-      "business",
-      "sports",
-      "photos",
-      "video",
-      "nbsp"
+      "english"
     ],
     "south_asia": [],
     "middle_east": [],
