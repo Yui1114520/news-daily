@@ -1,10 +1,6 @@
 {
   "domains": {
-    "diplomacy": [
-      "trenier",
-      "soho",
-      "jacky"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -17,9 +13,15 @@
   },
   "regions": {
     "north_america": [
-      "trenier",
-      "soho",
-      "jacky"
+      "xinhua",
+      "english",
+      "china",
+      "world",
+      "business",
+      "sports",
+      "photos",
+      "video",
+      "nbsp"
     ],
     "south_asia": [],
     "middle_east": [],
