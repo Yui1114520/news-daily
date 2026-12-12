@@ -1,6 +1,10 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "trenier",
+      "soho",
+      "jacky"
+    ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -12,7 +16,11 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "trenier",
+      "soho",
+      "jacky"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
@@ -23,5 +31,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
