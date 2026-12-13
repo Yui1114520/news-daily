@@ -4,7 +4,8 @@
       "https",
       "google",
       "articles",
-      "zoom"
+      "news",
+      "href"
     ],
     "livelihood": [],
     "tech": [],
@@ -21,17 +22,15 @@
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
-    "sub_sahara": [],
-    "east_europe": [
-      "zoom"
+    "sub_sahara": [
+      "xinhua",
+      "english"
     ],
+    "east_europe": [],
     "latin_america": [],
     "west_europe": [],
     "sea_oceania": [
-      "xinhua",
-      "english",
-      "news",
-      "opec"
+      "news"
     ],
     "central_asia": []
   },
