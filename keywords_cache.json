@@ -3,7 +3,8 @@
     "diplomacy": [
       "https",
       "google",
-      "articles"
+      "articles",
+      "zoom"
     ],
     "livelihood": [],
     "tech": [],
@@ -16,20 +17,21 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "href",
-      "china"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [],
-    "east_europe": [],
+    "east_europe": [
+      "zoom"
+    ],
     "latin_america": [],
     "west_europe": [],
     "sea_oceania": [
       "xinhua",
-      "english"
+      "english",
+      "news",
+      "opec"
     ],
     "central_asia": []
   },
