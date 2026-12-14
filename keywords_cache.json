@@ -4,13 +4,14 @@
       "https",
       "google",
       "articles",
-      "news",
       "href"
     ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
-    "ecology": [],
+    "ecology": [
+      "news"
+    ],
     "social_movement": [],
     "security": [],
     "economy": [],
@@ -24,7 +25,10 @@
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
-      "english"
+      "english",
+      "news",
+      "china",
+      "opec"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -34,5 +38,5 @@
     ],
     "central_asia": []
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
