@@ -19,7 +19,9 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "asml"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
@@ -27,8 +29,7 @@
       "xinhua",
       "english",
       "news",
-      "china",
-      "opec"
+      "chinese"
     ],
     "east_europe": [],
     "latin_america": [],
