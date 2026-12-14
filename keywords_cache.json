@@ -4,7 +4,8 @@
       "https",
       "google",
       "articles",
-      "href"
+      "href",
+      "news"
     ],
     "livelihood": [],
     "tech": [],
@@ -20,7 +21,8 @@
   },
   "regions": {
     "north_america": [
-      "asml"
+      "david",
+      "bowie"
     ],
     "south_asia": [],
     "middle_east": [],
@@ -28,8 +30,7 @@
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "chinese"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
