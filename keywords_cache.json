@@ -4,12 +4,13 @@
       "https",
       "google",
       "articles",
-      "href",
-      "news"
+      "href"
     ],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "news"
+    ],
     "ecology": [
       "news"
     ],
@@ -20,25 +21,25 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "david",
-      "bowie"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news"
+      "news",
+      "china",
+      "presidential",
+      "chinese"
     ],
     "east_europe": [],
     "latin_america": [],
-    "west_europe": [],
-    "sea_oceania": [
+    "west_europe": [
       "news"
     ],
+    "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
