@@ -29,14 +29,15 @@
       "xinhua",
       "english",
       "news",
-      "china",
-      "presidential",
-      "chinese"
+      "opec"
     ],
     "east_europe": [],
     "latin_america": [],
     "west_europe": [
-      "news"
+      "news",
+      "https",
+      "google",
+      "articles"
     ],
     "sea_oceania": [],
     "central_asia": []
