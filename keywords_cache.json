@@ -3,17 +3,14 @@
     "diplomacy": [
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [
       "news"
     ],
-    "ecology": [
-      "news"
-    ],
+    "ecology": [],
     "social_movement": [],
     "security": [],
     "economy": [],
@@ -21,15 +18,19 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "pretti",
+      "alex",
+      "jesus",
+      "ochoa"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "opec"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
