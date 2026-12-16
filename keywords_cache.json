@@ -7,10 +7,10 @@
     ],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [
+    "geopolitics": [],
+    "ecology": [
       "news"
     ],
-    "ecology": [],
     "social_movement": [],
     "security": [],
     "economy": [],
@@ -30,7 +30,8 @@
     "sub_sahara": [
       "xinhua",
       "english",
-      "news"
+      "news",
+      "opec"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -43,5 +44,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
