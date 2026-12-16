@@ -3,7 +3,9 @@
     "diplomacy": [
       "https",
       "google",
-      "articles"
+      "articles",
+      "news",
+      "href"
     ],
     "livelihood": [],
     "tech": [],
@@ -33,7 +35,8 @@
       "news",
       "https",
       "google",
-      "articles"
+      "articles",
+      "href"
     ],
     "sea_oceania": [],
     "central_asia": []
