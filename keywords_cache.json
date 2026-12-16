@@ -1,17 +1,15 @@
 {
   "domains": {
-    "diplomacy": [
-      "https",
-      "google",
-      "articles",
-      "news",
-      "href"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
     "ecology": [
-      "news"
+      "news",
+      "https",
+      "google",
+      "articles",
+      "href"
     ],
     "social_movement": [],
     "security": [],
