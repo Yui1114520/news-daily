@@ -18,20 +18,14 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "pretti",
-      "alex",
-      "jesus",
-      "ochoa"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "opec"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
