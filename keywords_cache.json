@@ -24,8 +24,7 @@
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "china"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -33,7 +32,10 @@
       "news",
       "https",
       "google",
-      "articles"
+      "articles",
+      "href",
+      "cgtn",
+      "china"
     ],
     "sea_oceania": [],
     "central_asia": []
