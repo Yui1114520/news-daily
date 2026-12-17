@@ -8,8 +8,7 @@
       "news",
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "social_movement": [],
     "security": [],
@@ -25,7 +24,8 @@
     "sub_sahara": [
       "xinhua",
       "english",
-      "news"
+      "news",
+      "china"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -33,11 +33,10 @@
       "news",
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
