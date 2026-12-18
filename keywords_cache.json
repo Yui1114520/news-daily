@@ -1,6 +1,9 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "ferdinand",
+      "marcos"
+    ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -25,7 +28,8 @@
     "sub_sahara": [
       "xinhua",
       "english",
-      "news"
+      "news",
+      "opec"
     ],
     "east_europe": [],
     "latin_america": [],
