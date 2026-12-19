@@ -1,12 +1,30 @@
 {
   "domains": {
     "diplomacy": [
-      "ferdinand",
-      "marcos"
+      "over",
+      "lebanon",
+      "starting",
+      "trump"
     ],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "jong",
+      "trump",
+      "meeting",
+      "north",
+      "scheduled",
+      "next",
+      "year",
+      "asean",
+      "linked",
+      "hong",
+      "kong",
+      "trade",
+      "centre",
+      "previously",
+      "embroiled"
+    ],
     "ecology": [
       "news",
       "https",
@@ -18,18 +36,36 @@
     "security": [],
     "economy": [],
     "culture": [],
-    "military": []
+    "military": [
+      "nato",
+      "times"
+    ]
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "police",
+      "luigi",
+      "mangione",
+      "sentenced",
+      "over",
+      "years",
+      "times",
+      "administration",
+      "megaspeed",
+      "unit",
+      "friday",
+      "court",
+      "prison",
+      "made",
+      "emergency"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "opec"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -38,10 +74,14 @@
       "https",
       "google",
       "articles",
-      "href"
+      "href",
+      "states",
+      "possible",
+      "senate",
+      "plan"
     ],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
