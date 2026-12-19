@@ -1,30 +1,9 @@
 {
   "domains": {
-    "diplomacy": [
-      "over",
-      "lebanon",
-      "starting",
-      "trump"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [
-      "jong",
-      "trump",
-      "meeting",
-      "north",
-      "scheduled",
-      "next",
-      "year",
-      "asean",
-      "linked",
-      "hong",
-      "kong",
-      "trade",
-      "centre",
-      "previously",
-      "embroiled"
-    ],
+    "geopolitics": [],
     "ecology": [
       "news",
       "https",
@@ -36,36 +15,16 @@
     "security": [],
     "economy": [],
     "culture": [],
-    "military": [
-      "nato",
-      "times"
-    ]
+    "military": []
   },
   "regions": {
-    "north_america": [
-      "police",
-      "luigi",
-      "mangione",
-      "sentenced",
-      "over",
-      "years",
-      "times",
-      "administration",
-      "megaspeed",
-      "unit",
-      "friday",
-      "court",
-      "prison",
-      "made",
-      "emergency"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
-      "english",
-      "news"
+      "english"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -75,10 +34,8 @@
       "google",
       "articles",
       "href",
-      "states",
-      "possible",
-      "senate",
-      "plan"
+      "luigi",
+      "mangione"
     ],
     "sea_oceania": [],
     "central_asia": []
