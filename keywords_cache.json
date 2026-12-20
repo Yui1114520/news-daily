@@ -21,13 +21,14 @@
     "north_america": [],
     "south_asia": [],
     "middle_east": [],
-    "east_asia": [],
-    "sub_sahara": [
-      "xinhua",
-      "english",
+    "east_asia": [
       "news"
     ],
-    "east_europe": [],
+    "sub_sahara": [],
+    "east_europe": [
+      "xinhua",
+      "english"
+    ],
     "latin_america": [],
     "west_europe": [
       "news",
