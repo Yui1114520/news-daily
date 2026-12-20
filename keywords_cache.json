@@ -24,7 +24,8 @@
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
-      "english"
+      "english",
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -38,5 +39,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
