@@ -21,9 +21,7 @@
     "north_america": [],
     "south_asia": [],
     "middle_east": [],
-    "east_asia": [
-      "news"
-    ],
+    "east_asia": [],
     "sub_sahara": [],
     "east_europe": [
       "xinhua",
@@ -38,7 +36,9 @@
       "articles",
       "href"
     ],
-    "sea_oceania": [],
+    "sea_oceania": [
+      "news"
+    ],
     "central_asia": []
   },
   "updated": "2026-12-21"
