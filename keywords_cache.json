@@ -22,11 +22,17 @@
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
-    "sub_sahara": [],
+    "sub_sahara": [
+      "news"
+    ],
     "east_europe": [
       "xinhua",
       "english",
-      "news"
+      "news",
+      "presidential",
+      "china",
+      "zelensky",
+      "election"
     ],
     "latin_america": [],
     "west_europe": [
@@ -36,10 +42,8 @@
       "articles",
       "href"
     ],
-    "sea_oceania": [
-      "news"
-    ],
+    "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
