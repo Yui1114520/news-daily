@@ -8,16 +8,13 @@
       "news",
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "social_movement": [],
     "security": [],
     "economy": [],
     "culture": [],
-    "military": [
-      "english"
-    ]
+    "military": []
   },
   "regions": {
     "north_america": [],
@@ -31,8 +28,7 @@
       "news",
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "sea_oceania": [],
     "central_asia": []
