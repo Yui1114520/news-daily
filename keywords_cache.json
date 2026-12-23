@@ -15,7 +15,9 @@
     "security": [],
     "economy": [],
     "culture": [],
-    "military": []
+    "military": [
+      "english"
+    ]
   },
   "regions": {
     "north_america": [],
@@ -35,5 +37,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
