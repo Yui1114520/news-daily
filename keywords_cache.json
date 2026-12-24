@@ -20,7 +20,9 @@
   "regions": {
     "north_america": [],
     "south_asia": [],
-    "middle_east": [],
+    "middle_east": [
+      "axios"
+    ],
     "east_asia": [],
     "sub_sahara": [],
     "east_europe": [],
@@ -32,10 +34,11 @@
       "articles",
       "href",
       "xinhua",
-      "english"
+      "english",
+      "former"
     ],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
