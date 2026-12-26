@@ -29,17 +29,10 @@
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [],
-    "east_europe": [
-      "href",
-      "https",
-      "google",
-      "articles"
-    ],
+    "east_europe": [],
     "latin_america": [],
     "west_europe": [
       "news",
-      "xinhua",
-      "english",
       "https",
       "google",
       "articles",
