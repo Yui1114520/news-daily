@@ -1,15 +1,19 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "north",
+      "resort",
+      "civilised",
+      "life",
+      "family"
+    ],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "shifting"
+    ],
     "ecology": [
-      "news",
-      "https",
-      "google",
-      "articles",
-      "href"
+      "news"
     ],
     "social_movement": [],
     "security": [],
@@ -19,7 +23,11 @@
   },
   "regions": {
     "north_america": [],
-    "south_asia": [],
+    "south_asia": [
+      "hasina",
+      "return",
+      "sheikh"
+    ],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [],
@@ -27,15 +35,13 @@
     "latin_america": [],
     "west_europe": [
       "news",
-      "https",
-      "google",
-      "articles",
       "xinhua",
       "english",
-      "href"
+      "police",
+      "former"
     ],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
