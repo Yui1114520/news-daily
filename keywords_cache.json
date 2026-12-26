@@ -1,44 +1,49 @@
 {
   "domains": {
-    "diplomacy": [
-      "north",
-      "resort",
-      "civilised",
-      "life",
-      "family"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [
-      "shifting"
-    ],
+    "geopolitics": [],
     "ecology": [
-      "news"
+      "news",
+      "https",
+      "google",
+      "articles",
+      "href"
     ],
     "social_movement": [],
     "security": [],
     "economy": [],
     "culture": [],
-    "military": []
+    "military": [
+      "href",
+      "https",
+      "news",
+      "google",
+      "articles"
+    ]
   },
   "regions": {
     "north_america": [],
-    "south_asia": [
-      "hasina",
-      "return",
-      "sheikh"
-    ],
+    "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [],
-    "east_europe": [],
+    "east_europe": [
+      "href",
+      "https",
+      "google",
+      "articles"
+    ],
     "latin_america": [],
     "west_europe": [
       "news",
       "xinhua",
       "english",
-      "police",
-      "former"
+      "https",
+      "google",
+      "articles",
+      "href"
     ],
     "sea_oceania": [],
     "central_asia": []
