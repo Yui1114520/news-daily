@@ -4,19 +4,7 @@
     "livelihood": [],
     "tech": [],
     "geopolitics": [
-      "after",
-      "cuba",
-      "finland",
-      "violation",
-      "suspected",
-      "military",
-      "warship",
-      "spotted",
-      "coast",
-      "about",
-      "dominican",
-      "georgia",
-      "parents"
+      "finland"
     ],
     "ecology": [
       "news"
@@ -25,48 +13,22 @@
     "security": [],
     "economy": [],
     "culture": [],
-    "military": [
-      "russian",
-      "japan",
-      "minister",
-      "death",
-      "polish",
-      "airspace",
-      "hezbollah"
-    ]
+    "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "anthropic",
+      "href",
+      "https",
+      "google",
+      "articles"
+    ],
     "south_asia": [],
     "middle_east": [
-      "israeli",
-      "least",
-      "people",
-      "prime",
-      "minister",
-      "fire",
-      "killed",
-      "protests",
-      "official",
-      "against",
-      "incitement",
-      "anti",
-      "government",
       "news"
     ],
-    "east_asia": [
-      "soldier",
-      "death",
-      "year",
-      "sending"
-    ],
-    "sub_sahara": [
-      "ebola",
-      "outbreak",
-      "government",
-      "data",
-      "paying"
-    ],
+    "east_asia": [],
+    "sub_sahara": [],
     "east_europe": [],
     "latin_america": [],
     "west_europe": [],
