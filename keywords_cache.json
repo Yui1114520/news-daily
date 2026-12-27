@@ -3,43 +3,75 @@
     "diplomacy": [],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "after",
+      "cuba",
+      "finland",
+      "violation",
+      "suspected",
+      "military",
+      "warship",
+      "spotted",
+      "coast",
+      "about",
+      "dominican",
+      "georgia",
+      "parents"
+    ],
     "ecology": [
-      "news",
-      "https",
-      "google",
-      "articles",
-      "href"
+      "news"
     ],
     "social_movement": [],
     "security": [],
     "economy": [],
     "culture": [],
     "military": [
-      "href",
-      "https",
-      "news",
-      "google",
-      "articles"
+      "russian",
+      "japan",
+      "minister",
+      "death",
+      "polish",
+      "airspace",
+      "hezbollah"
     ]
   },
   "regions": {
     "north_america": [],
     "south_asia": [],
-    "middle_east": [],
-    "east_asia": [],
-    "sub_sahara": [],
+    "middle_east": [
+      "israeli",
+      "least",
+      "people",
+      "prime",
+      "minister",
+      "fire",
+      "killed",
+      "protests",
+      "official",
+      "against",
+      "incitement",
+      "anti",
+      "government",
+      "news"
+    ],
+    "east_asia": [
+      "soldier",
+      "death",
+      "year",
+      "sending"
+    ],
+    "sub_sahara": [
+      "ebola",
+      "outbreak",
+      "government",
+      "data",
+      "paying"
+    ],
     "east_europe": [],
     "latin_america": [],
-    "west_europe": [
-      "news",
-      "https",
-      "google",
-      "articles",
-      "href"
-    ],
+    "west_europe": [],
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
