@@ -3,21 +3,25 @@
     "diplomacy": [],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [
-      "finland"
-    ],
+    "geopolitics": [],
     "ecology": [
-      "news"
+      "news",
+      "https",
+      "google",
+      "articles"
     ],
     "social_movement": [],
     "security": [],
     "economy": [],
     "culture": [],
-    "military": []
+    "military": [
+      "https",
+      "google",
+      "articles"
+    ]
   },
   "regions": {
     "north_america": [
-      "anthropic",
       "href",
       "https",
       "google",
@@ -25,13 +29,17 @@
     ],
     "south_asia": [],
     "middle_east": [
-      "news"
+      "xinhua",
+      "english",
+      "china"
     ],
     "east_asia": [],
     "sub_sahara": [],
     "east_europe": [],
     "latin_america": [],
-    "west_europe": [],
+    "west_europe": [
+      "news"
+    ],
     "sea_oceania": [],
     "central_asia": []
   },
