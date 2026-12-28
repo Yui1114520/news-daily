@@ -8,7 +8,8 @@
       "news",
       "https",
       "google",
-      "articles"
+      "articles",
+      "href"
     ],
     "social_movement": [],
     "security": [],
@@ -28,14 +29,13 @@
       "articles"
     ],
     "south_asia": [],
-    "middle_east": [
-      "xinhua",
-      "english",
-      "china"
-    ],
+    "middle_east": [],
     "east_asia": [],
     "sub_sahara": [],
-    "east_europe": [],
+    "east_europe": [
+      "xinhua",
+      "english"
+    ],
     "latin_america": [],
     "west_europe": [
       "news"
