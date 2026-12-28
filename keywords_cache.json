@@ -1,6 +1,8 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "foreman"
+    ],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -13,11 +15,7 @@
     ],
     "social_movement": [],
     "security": [],
-    "economy": [
-      "https",
-      "google",
-      "articles"
-    ],
+    "economy": [],
     "culture": [],
     "military": []
   },
@@ -26,7 +24,8 @@
       "href",
       "https",
       "google",
-      "articles"
+      "articles",
+      "news"
     ],
     "south_asia": [],
     "middle_east": [],
@@ -34,12 +33,11 @@
     "sub_sahara": [],
     "east_europe": [
       "xinhua",
-      "english"
-    ],
-    "latin_america": [],
-    "west_europe": [
+      "english",
       "news"
     ],
+    "latin_america": [],
+    "west_europe": [],
     "sea_oceania": [],
     "central_asia": []
   },
