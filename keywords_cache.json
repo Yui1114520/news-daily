@@ -18,12 +18,7 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "href",
-      "https",
-      "google",
-      "articles"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
@@ -35,7 +30,12 @@
     ],
     "latin_america": [],
     "west_europe": [],
-    "sea_oceania": [],
+    "sea_oceania": [
+      "href",
+      "https",
+      "google",
+      "articles"
+    ],
     "central_asia": []
   },
   "updated": "2026-12-29"
