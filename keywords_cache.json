@@ -1,8 +1,6 @@
 {
   "domains": {
-    "diplomacy": [
-      "foreman"
-    ],
+    "diplomacy": [],
     "livelihood": [],
     "tech": [],
     "geopolitics": [],
@@ -24,8 +22,7 @@
       "href",
       "https",
       "google",
-      "articles",
-      "news"
+      "articles"
     ],
     "south_asia": [],
     "middle_east": [],
@@ -41,5 +38,5 @@
     "sea_oceania": [],
     "central_asia": []
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
