@@ -3,13 +3,24 @@
     "diplomacy": [],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "cuba",
+      "strike",
+      "iran",
+      "attack",
+      "emergency",
+      "meeting",
+      "distance",
+      "between",
+      "european"
+    ],
     "ecology": [
       "news",
       "https",
       "google",
       "articles",
-      "href"
+      "href",
+      "police"
     ],
     "social_movement": [],
     "security": [],
@@ -18,14 +29,28 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "strikes",
+      "allies",
+      "president",
+      "democrats",
+      "after",
+      "military",
+      "emergency",
+      "meeting",
+      "sikh",
+      "distance",
+      "between",
+      "european"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
-    "sub_sahara": [],
-    "east_europe": [
+    "sub_sahara": [
       "xinhua",
-      "english",
+      "english"
+    ],
+    "east_europe": [
       "news"
     ],
     "latin_america": [],
@@ -34,9 +59,14 @@
       "href",
       "https",
       "google",
-      "articles"
+      "articles",
+      "news",
+      "johor",
+      "link",
+      "washington",
+      "post"
     ],
     "central_asia": []
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
