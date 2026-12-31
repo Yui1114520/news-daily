@@ -26,7 +26,8 @@
       "xinhua",
       "english",
       "news",
-      "china"
+      "china",
+      "official"
     ],
     "east_europe": [],
     "latin_america": [],
@@ -40,5 +41,5 @@
     ],
     "central_asia": []
   },
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
