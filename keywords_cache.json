@@ -8,8 +8,7 @@
       "news",
       "https",
       "google",
-      "articles",
-      "href"
+      "articles"
     ],
     "social_movement": [],
     "security": [],
@@ -18,22 +17,21 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "enze"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "china",
-      "official"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
     "west_europe": [],
     "sea_oceania": [
-      "href",
       "https",
       "google",
       "articles",
