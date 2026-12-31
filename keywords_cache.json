@@ -8,7 +8,8 @@
       "news",
       "https",
       "google",
-      "articles"
+      "articles",
+      "href"
     ],
     "social_movement": [],
     "security": [],
@@ -35,7 +36,8 @@
       "https",
       "google",
       "articles",
-      "news"
+      "news",
+      "href"
     ],
     "central_asia": []
   },
