@@ -18,18 +18,14 @@
     "military": []
   },
   "regions": {
-    "north_america": [
-      "enze"
-    ],
+    "north_america": [],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
       "xinhua",
       "english",
-      "news",
-      "police",
-      "lidl"
+      "news"
     ],
     "east_europe": [],
     "latin_america": [],
