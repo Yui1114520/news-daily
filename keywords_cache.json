@@ -1,9 +1,40 @@
 {
   "domains": {
-    "diplomacy": [],
+    "diplomacy": [
+      "after",
+      "least",
+      "germany",
+      "fireworks",
+      "kill",
+      "over",
+      "people",
+      "friday",
+      "israeli",
+      "attacks",
+      "dead",
+      "indian",
+      "kashmir",
+      "himalayan",
+      "avalanche"
+    ],
     "livelihood": [],
     "tech": [],
-    "geopolitics": [],
+    "geopolitics": [
+      "against",
+      "cuba",
+      "trump",
+      "strikes",
+      "embassy",
+      "iran",
+      "donald",
+      "following",
+      "drone",
+      "systems",
+      "intelligence",
+      "military",
+      "relations",
+      "beijing"
+    ],
     "ecology": [
       "news",
       "https",
@@ -18,13 +49,27 @@
     "military": []
   },
   "regions": {
-    "north_america": [],
+    "north_america": [
+      "president",
+      "donald",
+      "trade",
+      "over",
+      "tariffs",
+      "escalation",
+      "corruption",
+      "party",
+      "jinping",
+      "pictures",
+      "third",
+      "visitors",
+      "hong",
+      "kong",
+      "inside"
+    ],
     "south_asia": [],
     "middle_east": [],
     "east_asia": [],
     "sub_sahara": [
-      "xinhua",
-      "english",
       "news"
     ],
     "east_europe": [],
